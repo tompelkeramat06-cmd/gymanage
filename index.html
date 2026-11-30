@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>GyManage — Expense Control</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+    <div class="shell">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo">G<span>✦</span></div>
+                <div><strong>GyManage</strong><small>Expense intelligence</small></div>
+            </div>
+            <nav id="nav"><button class="active" data-page="overview">◈ Overview</button><button data-page="expenses">↗
+                    Pengeluaran</button><button data-page="income">↙ Pemasukan</button><button data-page="savings">◉
+                    Tabungan</button><button data-page="approvals">✓ Persetujuan</button><button data-page="bills">▤
+                    Tagihan</button><button data-page="cards">▣ Kartu perusahaan</button><button data-page="settings">⚙
+                    Pengaturan</button></nav>
+            <div class="sidefoot">
+                <div class="avatar">GM</div>
+                <div><b>Workspace</b><small>Personal / Company</small></div><button id="logout"
+                    title="Logout">↪</button>
+            </div>
+        </aside>
+        <main>
+            <header>
+                <div><small class="eyebrow">FINANCIAL WORKSPACE</small>
+                    <h1 id="heading">Overview</h1>
+                </div>
+                <div class="head-actions"><span class="status"><i></i> Data tersimpan</span><button class="primary"
+                        id="quickAdd">＋ Tambah transaksi</button></div>
+            </header>
+            <section id="content"></section>
+            <footer>GyManage <span>© 2026 · Expense control, simplified.</span></footer>
+        </main>
+    </div>
+    <div id="modal" class="modal hidden">
+        <div class="dialog"><button class="close" id="close">×</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="app.js"></script>
+</body>
+
+</html>
